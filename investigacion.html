@@ -330,6 +330,8 @@ let raf=0;addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(()=>{
 /* franjas de la guía */
 $$('.band').forEach(b=>{const p=PATS[b.dataset.p];b.style.backgroundImage=`url(data:image/webp;base64,${p[0]})`;const size=()=>{const tw=b.clientHeight*p[1];b.style.setProperty('--tw',tw+'px');b.style.setProperty('--dur',(tw/38).toFixed(1)+'s')};size();addEventListener('resize',size)});
 const bo=new IntersectionObserver(es=>es.forEach(e=>e.target.style.animationPlayState=e.isIntersecting?'running':'paused'));$$('.band').forEach(b=>bo.observe(b));
+/* tocar el logo siempre lleva al inicio de todo */
+document.querySelectorAll('.brand').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});if(location.hash)history.replaceState(null,'',location.pathname+location.search)}));
 </script>
 </body>
 </html>
