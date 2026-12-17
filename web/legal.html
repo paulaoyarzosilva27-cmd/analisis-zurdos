@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Zurdos: privacidad y términos</title>
+<meta name="claude:search" content="Política de privacidad, política de cookies y términos y condiciones de Zurdos: la otra mano, tienda de un libro acordeón y objetos para personas zurdas en Chile. Explica qué datos se piden, para qué se usan, cómo ejercer derechos sobre ellos y las condiciones de la preventa. Página de texto legal con índice, fondo blanco y Poppins.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap">
+<style>
+/* VOICE: claro, directo y sin letra chica escondida, con el mismo tono cálido de Zurdos.
+   IDEA: el anexo legal de la tienda, ordenado como un documento.
+   PICTURE: el isotipo y una franja de patrones arriba; el resto es texto bien compuesto.
+   COLOUR and TYPE: blanco y negro, Poppins; color solo en la franja.
+   LAYOUT: índice fijo a la izquierda en pantallas grandes, texto en una columna de 68 caracteres. */
+:root{color-scheme:light;--line:rgba(0,0,0,.1);--soft:#f5f5f7}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px;scroll-behavior:smooth}
+body{margin:0;background:#fff;color:#000;font:400 16.5px/1.65 "Poppins",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3,p,ul{margin:0}
+:focus-visible{outline:2px solid #000;outline-offset:3px;border-radius:6px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.hdr{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:20px;height:calc(56px + env(safe-area-inset-top,0px));padding:env(safe-area-inset-top,0px) max(22px,env(safe-area-inset-right,0px)) 0 max(22px,env(safe-area-inset-left,0px));background:rgba(255,255,255,.85);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);box-shadow:0 1px 0 var(--line)}
+.brand{display:flex;align-items:center;gap:9px;text-decoration:none;color:#000;font-weight:700;letter-spacing:-.03em;margin-right:auto}
+.brand img{width:26px;height:26px}
+.btn{display:inline-flex;align-items:center;min-height:36px;padding:0 16px;border-radius:99px;background:#000;color:#fff;font:500 .85rem/1 "Poppins",sans-serif;text-decoration:none}
+.band{height:clamp(56px,7vw,90px);background:url(pat1.png) repeat-x 0 50%/auto 100%}
+.wrap{max-width:1100px;margin:0 auto;padding:clamp(56px,8vw,100px) max(22px,env(safe-area-inset-right,0px)) 80px max(22px,env(safe-area-inset-left,0px));display:grid;grid-template-columns:220px minmax(0,1fr);gap:clamp(32px,6vw,80px)}
+.toc{position:sticky;top:96px;align-self:start;display:grid;gap:10px;font-size:.92rem}
+.toc a{color:#000;text-decoration:none;opacity:.65}
+.toc a:hover{opacity:1}
+.toc b{font-weight:600;margin-bottom:6px}
+main{max-width:68ch}
+h1{font-size:clamp(2.2rem,5vw,3.6rem);font-weight:300;letter-spacing:-.04em;line-height:1.05}
+h1 b{font-weight:700}
+.upd{margin-top:14px;font-size:.9rem}
+section{padding-top:56px;margin-top:56px;box-shadow:0 -1px 0 var(--line)}
+section:first-of-type{box-shadow:none;margin-top:24px}
+h2{font-size:clamp(1.6rem,3vw,2.2rem);font-weight:700;letter-spacing:-.03em;line-height:1.15;margin-bottom:18px}
+h3{font-size:1.08rem;font-weight:600;margin:28px 0 8px}
+p+p{margin-top:12px}
+ul{padding-left:1.2em;margin-top:8px}
+li+li{margin-top:6px}
+.note{background:var(--soft);border-radius:16px;padding:18px 20px;margin-top:22px;font-size:.95rem}
+table{width:100%;border-collapse:collapse;margin-top:14px;font-size:.92rem}
+th,td{text-align:left;padding:10px 8px;box-shadow:0 1px 0 var(--line);vertical-align:top}
+th{font-weight:600}
+a{color:#000}
+.foot{max-width:1100px;margin:0 auto;padding:30px max(22px,env(safe-area-inset-right,0px)) calc(30px + env(safe-area-inset-bottom,0px)) max(22px,env(safe-area-inset-left,0px));display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.85rem;box-shadow:0 -1px 0 var(--line)}
+@media (max-width:820px){.wrap{grid-template-columns:1fr}.toc{position:static;display:flex;overflow-x:auto;gap:20px;padding-bottom:8px;-webkit-overflow-scrolling:touch;scrollbar-width:none}.toc a{flex:none}.toc b{display:none}.toc a{white-space:nowrap}}
+@media (max-width:600px){table{font-size:.85rem}}
+</style>
+</head>
+<body>
+<header class="hdr"><a class="brand" href="index.html"><img src="iso.png" alt="">zurdos.</a><a class="btn" href="index.html">Volver a Zurdos</a></header>
+<div class="band" role="presentation"></div>
+<div class="wrap">
+  <nav class="toc" aria-label="Índice"><b>En esta página</b><a href="#privacidad">Privacidad</a><a href="#derechos">Tus derechos</a><a href="#cookies">Cookies</a><a href="#terminos">Términos y condiciones</a><a href="#compras">Compras</a><a href="#preventa">Preventa</a></nav>
+  <main>
+    <h1>Tus datos<br><b>son tuyos.</b></h1>
+    <p class="upd">Última actualización: 10 de diciembre de 2026.</p>
+
+    <section id="privacidad">
+      <h2>Política de privacidad</h2>
+      <p>En Zurdos pedimos lo mínimo y lo usamos solo para lo que te contamos aquí. Esta política explica qué datos recogemos en este sitio, para qué, cuánto tiempo los guardamos y cómo puedes pedir que los cambiemos o los borremos.</p>
+      <h3>Quién es responsable</h3>
+      <p>El responsable de los datos es Zurdos: la otra mano, el proyecto que diseña y vende el libro acordeón y la línea de objetos para personas zurdas que ves en este sitio. Puedes comunicarte con nosotros a través del formulario del sitio, eligiendo el motivo «Una solicitud sobre mis datos».</p>
+      <h3>Qué datos pedimos</h3>
+      <p>Solo cuando tú completas el formulario para que te avisemos de la preventa:</p>
+      <ul><li>Tu nombre (opcional).</li><li>Tu correo electrónico.</li><li>El motivo de tu mensaje y, si quieres, un comentario.</li><li>Tu consentimiento y la fecha en que lo diste.</li></ul>
+      <p>En el carrito y la compra de demostración, lo que eliges y escribes (nombre, correo y dirección) solo vive en tu navegador mientras completas los pasos: no se envía ni se guarda en ningún lado, y se borra al terminar la compra o al recargar la página.</p>
+      <p>No pedimos RUT, teléfono ni datos de pago. Tampoco pedimos información sobre tu salud ni otros datos sensibles. Ser zurdo no se nos dice a menos que tú quieras contarlo.</p>
+      <h3>Para qué los usamos</h3>
+      <ul><li>Avisarte cuando abra la preventa del libro y de los objetos.</li><li>Responder tu consulta o tu solicitud sobre tus datos.</li></ul>
+      <p>No vendemos, arrendamos ni compartimos tus datos con terceros para publicidad. No los usamos para perfiles ni decisiones automatizadas.</p>
+      <h3>Por qué podemos usarlos</h3>
+      <p>Porque tú nos das tu consentimiento al marcar la casilla del formulario, como exige la Ley N° 19.628 sobre protección de la vida privada. Puedes retirarlo cuando quieras, y retirarlo no afecta lo que hicimos antes con tu permiso.</p>
+      <h3>Dónde se guardan y quién los ve</h3>
+      <p>En esta versión del sitio el formulario funciona como demostración: lo que escribes no se envía ni se guarda en ningún lado. Si más adelante se activa la preventa real, esta política se actualizará antes de recoger cualquier dato.</p>
+      <h3>Cuánto tiempo los guardamos</h3>
+      <p>Hasta que termine la preventa, y como máximo 12 meses desde que completaste el formulario. Después los borramos. Si antes nos pides borrarlos, lo hacemos de inmediato.</p>
+      <h3>Seguridad</h3>
+      <ul><li>La conexión al sitio es cifrada (HTTPS).</li><li>El sitio no usa herramientas de analítica, píxeles de publicidad ni rastreadores.</li><li>Lo que escribes en el formulario se trata siempre como texto: nunca se ejecuta como código en la página.</li><li>Pedimos solo los datos necesarios para avisarte.</li></ul>
+      <h3>Servicios de terceros</h3>
+      <p>Para mostrar el sitio, tu navegador descarga la tipografía Poppins desde Google Fonts y dos bibliotecas de código (three.js y Lenis) desde los servidores públicos cdnjs y jsDelivr. Esos servicios pueden registrar tu dirección IP, como ocurre al visitar cualquier página. No les enviamos ningún dato del formulario.</p>
+      <div class="note">La nueva Ley N° 21.719 de protección de datos personales entrará en vigencia el 15 de octubre de 2027, según la Ley N° 21.855. Esta política ya sigue sus principios de finalidad, proporcionalidad, seguridad y transparencia, y la actualizaremos cuando la ley comience a regir.</div>
+    </section>
+
+    <section id="derechos">
+      <h2>Tus derechos</h2>
+      <p>Sobre tus datos, puedes pedirnos en cualquier momento:</p>
+      <ul><li><b>Acceso:</b> saber qué datos tuyos guardamos.</li><li><b>Rectificación:</b> corregir un dato equivocado.</li><li><b>Cancelación o eliminación:</b> borrar tus datos.</li><li><b>Oposición:</b> que dejemos de usarlos.</li></ul>
+      <p>Hay dos formas de hacerlo:</p>
+      <ul><li>Si completaste el formulario con tu cuenta, al volver a él verás tu registro y un botón para <b>borrar tus datos</b> al instante.</li><li>También puedes enviar el formulario con el motivo «Una solicitud sobre mis datos». Te responderemos dentro de los plazos que fija la ley.</li></ul>
+    </section>
+
+    <section id="cookies">
+      <h2>Política de cookies</h2>
+      <p>Este sitio <b>no usa cookies de publicidad ni de seguimiento</b>. Solo guarda en tu propio navegador dos preferencias pequeñas, mediante el almacenamiento local, para que la página funcione como elegiste:</p>
+      <table><thead><tr><th>Nombre</th><th>Para qué sirve</th><th>Duración</th></tr></thead>
+      <tbody><tr><td>zurdos-hand</td><td>Recordar si activaste el modo zurdo.</td><td>Hasta que la borres</td></tr>
+      <tr><td>zurdos-cookies</td><td>Recordar tu elección en el aviso de cookies.</td><td>Hasta que la borres</td></tr></tbody></table>
+      <p style="margin-top:14px">Si eliges «Solo lo necesario», no guardamos tu preferencia de modo zurdo y la página vuelve al modo diestro en cada visita. Puedes borrar estas preferencias desde la configuración de tu navegador o con el botón de abajo.</p>
+      <p style="margin-top:18px"><button class="btn" id="reset" type="button" style="border:0;cursor:pointer">Borrar mis preferencias</button> <span id="resetMsg" role="status" style="margin-left:10px;font-size:.9rem"></span></p>
+    </section>
+
+    <section id="terminos">
+      <h2>Términos y condiciones</h2>
+      <h3>Uso del sitio</h3>
+      <p>Este sitio presenta el libro acordeón Zurdos: la otra mano y su línea de objetos. Al usarlo aceptas estos términos. Te pedimos usarlo de buena fe y no intentar afectar su funcionamiento.</p>
+      <h3>Propiedad intelectual</h3>
+      <p>Los textos, el logotipo, el isotipo, los patrones, los personajes, las ilustraciones y las fotografías de este sitio pertenecen a Zurdos: la otra mano. No puedes copiarlos, modificarlos ni usarlos con fines comerciales sin autorización escrita.</p>
+      <h3>Datos de la encuesta</h3>
+      <p>Las cifras que mostramos vienen de una encuesta propia, respondida de forma voluntaria por 193 personas zurdas entre junio y julio de 2026 (puedes ver <a href="../">los resultados</a>). Las publicamos solo como resultados agregados: ninguna respuesta permite identificar a quien la dio.</p>
+      <h3>Precios y productos</h3>
+      <p>Los precios están en pesos chilenos e incluyen IVA. Las imágenes de los productos son referenciales y pueden variar levemente en color o terminación respecto del producto final.</p>
+      <h3>Derechos como consumidor</h3>
+      <p>Cuando la venta esté abierta, tendrás los derechos que establece la Ley N° 19.496 sobre protección de los derechos de los consumidores, incluidas la garantía legal y el derecho a retracto en compras a distancia en los casos y plazos que la ley señala. Antes de confirmar una compra te mostraremos el precio total, el costo y plazo de despacho y las condiciones de cambio y devolución. El detalle está en las <a href="#compras">condiciones de compra</a>.</p>
+      <h3>Cambios a estos términos</h3>
+      <p>Podemos actualizar estos términos. Siempre indicaremos la fecha de la última actualización al inicio de esta página.</p>
+      <h3>Ley aplicable</h3>
+      <p>Estos términos se rigen por las leyes de la República de Chile.</p>
+    </section>
+
+    <section id="compras">
+      <h2>Condiciones de compra</h2>
+      <div class="note">Hoy la tienda funciona en modo de demostración: puedes recorrer la compra completa, pero no se cobra nada y no se envía ningún producto.</div>
+      <h3>Precio y total</h3>
+      <p>Los precios de cada producto se muestran con IVA incluido. Antes de pagar verás el total de tu pedido, con el costo de despacho incluido. Puedes agregar hasta cinco unidades de cada producto a tu carrito.</p>
+      <h3>Despacho y retiro</h3>
+      <ul><li>Retiro en punto de entrega: gratis. Te avisamos por correo cuando tu pedido esté listo.</li><li>Despacho a domicilio: $3.990, a todo Chile, en un plazo de 3 a 6 días hábiles desde la confirmación del pago.</li></ul>
+      <h3>Pago</h3>
+      <p>El pago se realiza en la plataforma segura del medio de pago. Zurdos no ve ni guarda los datos de tu tarjeta. También puedes pagar por transferencia bancaria.</p>
+      <h3>Confirmación</h3>
+      <p>Después de pagar te enviamos por correo la confirmación de tu compra, con el detalle del pedido y estas condiciones.</p>
+      <h3>Derecho a retracto</h3>
+      <p>Como es una compra a distancia, tienes 10 días desde que recibes el producto para arrepentirte, siempre que no lo hayas usado (Ley N° 19.496, artículo 3° bis). Si no te enviamos la confirmación escrita de la compra, ese plazo se extiende a 90 días. Te devolvemos lo pagado.</p>
+      <h3>Garantía legal</h3>
+      <p>Si el producto llega con fallas o defectos, tienes 6 meses desde que lo recibes para elegir entre el cambio, la reparación gratuita o la devolución de lo pagado.</p>
+      <h3>Cómo ejercer tus derechos</h3>
+      <p>Escríbenos desde el formulario del sitio, eligiendo el motivo «Tengo una consulta», con tu número de pedido. Te responderemos al correo que nos indiques.</p>
+    </section>
+
+    <section id="preventa">
+      <h2>Condiciones de la preventa</h2>
+      <ul><li>Hoy solo puedes inscribirte para recibir un aviso. Inscribirte no te obliga a comprar ni implica ningún pago.</li><li>Cuando abra la preventa, te escribiremos una sola vez al correo que nos diste, con el precio final, la forma de pago y la fecha estimada de despacho.</li><li>El precio de referencia del libro acordeón es $19.990 con IVA.</li><li>Puedes darte de baja cuando quieras desde el mismo formulario.</li></ul>
+    </section>
+  </main>
+</div>
+<footer class="foot"><span><b>Zurdos: la otra mano</b> · Hecho a nuestra mano, con orgullo zurdo</span><span>© 2026</span></footer>
+<script>
+{
+const b=document.getElementById('reset'),m=document.getElementById('resetMsg');
+b.addEventListener('click',()=>{try{localStorage.removeItem('zurdos-hand');localStorage.removeItem('zurdos-cookies');m.textContent='Listo, borramos tus preferencias.'}catch(e){m.textContent='Tu navegador no permite guardar preferencias, así que no había nada que borrar.'}});
+}
+</script>
+</body>
+</html>
