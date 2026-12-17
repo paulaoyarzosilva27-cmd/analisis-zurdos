@@ -1297,28 +1297,12 @@ else{
   const fit=(x,i,X,Y,w,h)=>{if(!i)return;const r=Math.min(w/i.width,h/i.height),dw=i.width*r,dh=i.height*r;x.drawImage(i,X+(w-dw)/2,Y+(h-dh)/2,dw,dh)};
   function tema(x,n,t,sub,ch){x.fillStyle='#000';x.font='500 34px Poppins';x.fillText(n,80,110);x.font='700 104px Poppins';x.fillText(t,74,240);x.font='300 40px Poppins';sub.forEach((l,k)=>x.fillText(l,80,312+k*52));fit(x,ch,280,470,560,470)}
   function patron(x,p){if(!p)return;const h=S*p.height/p.width*1.6,w=S*1.6;for(let k=0;k*h<S+h;k++)x.drawImage(p,k%2?-S*.3:0,k*h-20,w,h)}
+  /* texturas: las 28 páginas del libro (versión sin spoilers). Cara A = 1 a 14, cara B = 15 a 28 */
   async function texturas(){
-    await document.fonts.load('700 100px Poppins');await document.fonts.load('300 40px Poppins');await document.fonts.load('500 30px Poppins');
-    const [iso,isoA,c1,c2,c3,c4,p1,p2,p3,p4]=await Promise.all(['iso.png','iso_amarillo_2.png','ch_asterisco.png','ch_circulo.png','ch_cuarto.png','ch_arco.png','pat1.png','pat2.png','pat3.png','pat4.png'].map(load));
-    const front=[
-      cv(x=>{x.fillStyle='#000';x.font='700 150px Poppins';x.fillText('Zurdos',78,210);x.font='300 64px Poppins';x.fillText('La otra mano.',84,290);
-        for(let r=0;r<4;r++)for(let c=0;c<4;c++)fit(x,(r===0&&c===3)?isoA:iso,82+c*218,360+r*158,170,140)}),
-      cv(x=>tema(x,'Tema 1','Mitos',['Lo que se dice de los zurdos,','y lo que de verdad se sabe.'],c1)),
-      cv(x=>patron(x,p1)),
-      cv(x=>tema(x,'Tema 2','Adaptaciones',['Cada zurdo resuelve a su','manera un mundo de diestros.'],c2)),
-      cv(x=>patron(x,p2)),
-      cv(x=>tema(x,'Tema 3','Personajes',['Zurdos famosos para','sentirse acompañado.'],c3)),
-      cv(x=>patron(x,p3)),
-      cv(x=>tema(x,'Tema 4','Entorno',['Tijeras, cuadernos, puertas','y mouse, desde la izquierda.'],c4)),
-      cv(x=>patron(x,p4)),
-      cv(x=>{for(let r=0;r<3;r++)for(let c=0;c<3;c++)fit(x,[isoA,iso,iso][(r+c)%3],110+c*280,110+r*280,240,240)}),
-      cv(x=>{x.save();x.translate(S,0);x.scale(-1,1);patron(x,p1);x.restore()}),
-      cv(x=>patron(x,p3)),
-      cv(x=>{x.save();x.translate(S,0);x.scale(-1,1);patron(x,p2);x.restore()}),
-      cv(x=>{fit(x,iso,312,250,400,400);x.fillStyle='#000';x.textAlign='center';x.font='700 96px Poppins';x.fillText('Zurdos',S/2,790);x.font='300 44px Poppins';x.fillText('La otra mano.',S/2,860)})];
-    const cols=['azul','celeste','amarillo','naranjo','verde','rosado','azul','celeste','amarillo','naranjo','verde','rosado','azul','amarillo'];
-    const backImgs=await Promise.all(cols.map((c,k)=>load(`iso_${c}_${k%2?1:2}.png`)));
-    const back=backImgs.map((im,k)=>cv(x=>{if(k===13){patron(x,p4);return}if(k===6){patron(x,p2);return}fit(x,im,150,150,724,724)}));
+    const pg=await Promise.all(Array.from({length:28},(_,i)=>load(`libro_p${String(i+1).padStart(2,'0')}.webp`)));
+    const page=i=>cv(x=>{if(pg[i])x.drawImage(pg[i],0,0,S,S)});
+    const front=[],back=[];
+    for(let k=0;k<N;k++){front.push(page(k));back.push(page(27-k))}
     return {front,back};
   }
 
